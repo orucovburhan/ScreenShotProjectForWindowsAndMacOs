@@ -1,0 +1,14 @@
+/Users/burhanorucov/Documents/RiderProjects/ScreenShotProject/ScreenShotProject/bin/Debug/net9.0/ScreenShotProject
+/Users/burhanorucov/Documents/RiderProjects/ScreenShotProject/ScreenShotProject/bin/Debug/net9.0/ScreenShotProject.deps.json
+/Users/burhanorucov/Documents/RiderProjects/ScreenShotProject/ScreenShotProject/bin/Debug/net9.0/ScreenShotProject.runtimeconfig.json
+/Users/burhanorucov/Documents/RiderProjects/ScreenShotProject/ScreenShotProject/bin/Debug/net9.0/ScreenShotProject.dll
+/Users/burhanorucov/Documents/RiderProjects/ScreenShotProject/ScreenShotProject/bin/Debug/net9.0/ScreenShotProject.pdb
+/Users/burhanorucov/Documents/RiderProjects/ScreenShotProject/ScreenShotProject/obj/Debug/net9.0/ScreenShotProject.GeneratedMSBuildEditorConfig.editorconfig
+/Users/burhanorucov/Documents/RiderProjects/ScreenShotProject/ScreenShotProject/obj/Debug/net9.0/ScreenShotProject.AssemblyInfoInputs.cache
+/Users/burhanorucov/Documents/RiderProjects/ScreenShotProject/ScreenShotProject/obj/Debug/net9.0/ScreenShotProject.AssemblyInfo.cs
+/Users/burhanorucov/Documents/RiderProjects/ScreenShotProject/ScreenShotProject/obj/Debug/net9.0/ScreenShotProject.csproj.CoreCompileInputs.cache
+/Users/burhanorucov/Documents/RiderProjects/ScreenShotProject/ScreenShotProject/obj/Debug/net9.0/ScreenShotProject.dll
+/Users/burhanorucov/Documents/RiderProjects/ScreenShotProject/ScreenShotProject/obj/Debug/net9.0/refint/ScreenShotProject.dll
+/Users/burhanorucov/Documents/RiderProjects/ScreenShotProject/ScreenShotProject/obj/Debug/net9.0/ScreenShotProject.pdb
+/Users/burhanorucov/Documents/RiderProjects/ScreenShotProject/ScreenShotProject/obj/Debug/net9.0/ScreenShotProject.genruntimeconfig.cache
+/Users/burhanorucov/Documents/RiderProjects/ScreenShotProject/ScreenShotProject/obj/Debug/net9.0/ref/ScreenShotProject.dll
