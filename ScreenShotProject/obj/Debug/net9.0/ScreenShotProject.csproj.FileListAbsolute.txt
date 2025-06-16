@@ -12,3 +12,4 @@
 /Users/burhanorucov/Documents/RiderProjects/ScreenShotProject/ScreenShotProject/obj/Debug/net9.0/ScreenShotProject.pdb
 /Users/burhanorucov/Documents/RiderProjects/ScreenShotProject/ScreenShotProject/obj/Debug/net9.0/ScreenShotProject.genruntimeconfig.cache
 /Users/burhanorucov/Documents/RiderProjects/ScreenShotProject/ScreenShotProject/obj/Debug/net9.0/ref/ScreenShotProject.dll
+/Users/burhanorucov/Documents/RiderProjects/ScreenShotProject/ScreenShotProject/obj/Debug/net9.0/ScreenShotProject.sourcelink.json

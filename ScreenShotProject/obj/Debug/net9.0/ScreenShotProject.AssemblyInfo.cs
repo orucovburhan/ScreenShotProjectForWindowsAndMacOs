@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("ScreenShotProject")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+af801cdf98230eb281df8ce59f4a26840c6224b8")]
 [assembly: System.Reflection.AssemblyProductAttribute("ScreenShotProject")]
 [assembly: System.Reflection.AssemblyTitleAttribute("ScreenShotProject")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
